@@ -1,0 +1,6 @@
+nome = input('digite o nome de uma cidade:').title()
+print('verificando se ela existe...')
+print('vamos ver se ela comeca com Santo no nome...')
+divisao = nome.split()
+print(divisao[0])
+print('Santo' in divisao[0])
